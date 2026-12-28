@@ -1,0 +1,9 @@
+data/
+backups/
+.git/
+.github/
+assets/
+README.md
+reports/
+tests/
+*.log
